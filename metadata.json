@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix NEXUS Tech - E-Commerce \u0026 Gestion d\u0027Inventaire",
+  "description": "Plateforme e-commerce complète avec gestion automatique des stocks, tableau de bord analytique, notifications push en temps réel, paiements sécurisés et espace administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
